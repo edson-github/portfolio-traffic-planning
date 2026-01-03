@@ -1,0 +1,22 @@
+# Core dependencies
+anthropic==0.34.0
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+pydantic==2.5.0
+
+# CLI tools
+click==8.1.7
+rich==13.7.0
+
+# Date/time
+python-dateutil==2.8.2
+
+# File handling
+pyyaml==6.0.1
+
+# Optional (for advanced features)
+# google-api-python-client==2.108.0  # Google Sheets API
+# google-auth==2.25.2
+# pandas==2.1.4  # Analytics processing

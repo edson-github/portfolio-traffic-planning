@@ -1,0 +1,8 @@
+# This directory stores generated content
+
+Generated files are organized by platform:
+- linkedin/ - LinkedIn posts
+- twitter/ - Twitter threads  
+- multiplier/ - Multi-format batches
+
+Files in this directory are git-ignored by default.

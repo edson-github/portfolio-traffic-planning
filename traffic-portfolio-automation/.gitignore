@@ -1,0 +1,103 @@
+# =====================================================
+# PYTHON
+# =====================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# =====================================================
+# SECRETS & CREDENTIALS
+# =====================================================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+token.json
+
+# =====================================================
+# GENERATED CONTENT
+# =====================================================
+generated/linkedin/*.txt
+generated/twitter/*.txt
+generated/archive/*
+!generated/.gitkeep
+!generated/*/.gitkeep
+
+# =====================================================
+# LOGS
+# =====================================================
+logs/
+*.log
+*.log.*
+
+# =====================================================
+# IDE & EDITORS
+# =====================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# =====================================================
+# OS
+# =====================================================
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =====================================================
+# TESTING
+# =====================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =====================================================
+# TEMPORARY FILES
+# =====================================================
+*.tmp
+*.bak
+*.cache
+temp/
+tmp/
+
+# =====================================================
+# SPECIFIC TO THIS PROJECT
+# =====================================================
+# Backup de posts publicados (pode querer versionar)
+# generated/archive/*.txt
+
+# Analytics data (local cache)
+analytics_cache/
+
+# Make.com exported scenarios (keep versioned)
+# !make-scenarios/*.json
