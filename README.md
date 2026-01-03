@@ -271,7 +271,7 @@ MIT License - veja LICENSE file para detalhes
 **Edson Andrade**
 - Portfolio: https://edson-andrade.com.br
 - LinkedIn: https://linkedin.com/in/edson-andrade
-- Email: edson@edson-andrade.com.br
+- Email: admin@edson-andrade.com.br
 
 ## 🎯 Roadmap
 
